@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://xushuo0629.github.io/">Website</a> ·
-  <a href="https://scholar.google.com.hk/citations?hl=zh-CN&user=bNgS5LIAAAAJ">Google Scholar</a> ·
+  <a href="https://scholar.google.com/citations?user=bNgS5LIAAAAJ&hl=zh-CN">Google Scholar</a> ·
   <a href="https://orcid.org/0009-0001-2827-3858">ORCID</a> ·
   <a href="https://www.researchgate.net/profile/Shuo-Xu-21">ResearchGate</a> ·
   <a href="mailto:xu-s19@tsinghua.org.cn">Email</a> ·
