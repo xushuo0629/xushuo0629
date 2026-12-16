@@ -25,7 +25,6 @@
 </p>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=xushuo0629&label=Profile%20Views&style=for-the-badge&color=0969DA" alt="Profile views">
   <img src="https://img.shields.io/github/followers/xushuo0629?label=Followers&style=for-the-badge&color=8250DF&labelColor=0969DA&logo=github" alt="GitHub followers">
 </p>
 
@@ -42,10 +41,6 @@ I am an Algorithm Engineer at **Hefei Meyer Optoelectronic Technology INC.** in 
 > 🔬 X-ray imaging · ⚛️ Radiation field calculation · 🧠 Deep learning for image analysis
 
 ## 📊 GitHub Analytics
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=xushuo0629&theme=github&bg_color=ffffff&title_color=0969DA&text_color=24292F&icon_color=8250DF&border_color=D0D7DE" alt="Profile Summary" />
-</div>
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=xushuo0629&show_icons=true&theme=default&rank_icon=github&bg_color=ffffff&title_color=0969DA&text_color=24292F&icon_color=8250DF&border_color=D0D7DE&custom_title=Shuo%20Xu%27s%20GitHub%20Stats" alt="GitHub Stats" />
