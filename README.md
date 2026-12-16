@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/xushuo0629">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=760&lines=Hi%2C+I+am+Shuo+Xu+(%E8%AE%B8%E7%A1%95);Algorithm+Engineer+%40+Hefei+Meyer+Optoelectronic;Ph.D.+%40+Tsinghua+University+(INET);X-ray+Imaging+%C2%B7+Radiation+Field+Calculation+%C2%B7+Deep+Learning" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=960&height=60&lines=Hi%2C+I+am+Shuo+Xu+(%E8%AE%B8%E7%A1%95);Algorithm+Engineer+%40+Hefei+Meyer+Optoelectronic;Ph.D.+%40+Tsinghua+University+(INET);X-ray+Imaging+%C2%B7+Radiation+Field+Calculation+%C2%B7+Deep+Learning" alt="Typing SVG" />
 </a>
 
 <h3>许硕 · Shuo Xu</h3>
