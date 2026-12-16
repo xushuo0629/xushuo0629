@@ -1,11 +1,11 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,45:4C1D95,100:2563EB&height=220&section=header&text=Shuo%20Xu%20%C2%B7%20%E8%AE%B8%E7%A1%95&fontSize=44&fontColor=FFFFFF&desc=Algorithm%20Engineer%20%7C%20X-ray%20Imaging%20%26%20Deep%20Learning&descAlignY=62&descSize=16&animation=fadeIn&fontAlignY=40" alt="Shuo Xu header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFFFFF,45:DBEAFE,100:EDE9FE&height=220&section=header&text=Shuo%20Xu%20%C2%B7%20%E8%AE%B8%E7%A1%95&fontSize=44&fontColor=24292F&desc=Algorithm%20Engineer%20%7C%20X-ray%20Imaging%20%26%20Deep%20Learning&descAlignY=62&descSize=16&animation=fadeIn&fontAlignY=40" alt="Shuo Xu header" />
 </div>
 
 <div align="center">
 
 <a href="https://github.com/xushuo0629">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=7DCFFF&background=1a1b27&center=true&vCenter=true&width=960&height=60&lines=Hi%2C+I+am+Shuo+Xu+(%E8%AE%B8%E7%A1%95);Algorithm+Engineer+%40+Hefei+Meyer+Optoelectronic;Ph.D.+%40+Tsinghua+University+(INET);X-ray+Imaging+%C2%B7+Radiation+Field+Calculation+%C2%B7+Deep+Learning" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=24292F&background=ffffff&center=true&vCenter=true&width=960&height=60&lines=Hi%2C+I+am+Shuo+Xu+(%E8%AE%B8%E7%A1%95);Algorithm+Engineer+%40+Hefei+Meyer+Optoelectronic;Ph.D.+%40+Tsinghua+University+(INET);X-ray+Imaging+%C2%B7+Radiation+Field+Calculation+%C2%B7+Deep+Learning" alt="Typing SVG" />
 </a>
 
 <h3>许硕 · Shuo Xu</h3>
@@ -25,8 +25,8 @@
 </p>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=xushuo0629&label=Profile%20Views&style=for-the-badge&color=7AA2F7" alt="Profile views">
-  <img src="https://img.shields.io/github/followers/xushuo0629?label=Followers&style=for-the-badge&color=BB9AF7&labelColor=1a1b27&logo=github" alt="GitHub followers">
+  <img src="https://komarev.com/ghpvc/?username=xushuo0629&label=Profile%20Views&style=for-the-badge&color=0969DA" alt="Profile views">
+  <img src="https://img.shields.io/github/followers/xushuo0629?label=Followers&style=for-the-badge&color=8250DF&labelColor=0969DA&logo=github" alt="GitHub followers">
 </p>
 
 </div>
@@ -44,16 +44,16 @@ I am an Algorithm Engineer at **Hefei Meyer Optoelectronic Technology INC.** in 
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=xushuo0629&theme=tokyonight" alt="Profile Summary" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=xushuo0629&theme=github&bg_color=ffffff&title_color=0969DA&text_color=24292F&icon_color=8250DF&border_color=D0D7DE" alt="Profile Summary" />
 </div>
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=xushuo0629&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&bg_color=1a1b27&title_color=7AA2F7&text_color=C0CAF5&icon_color=BB9AF7&border_color=1a1b27&custom_title=Shuo%20Xu%27s%20GitHub%20Stats" alt="GitHub Stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=xushuo0629&theme=tokyonight&hide_border=true&background=1a1b27&border=1a1b27&stroke=1a1b27&ring=BB9AF7&fire=7DCFFF&currStreakNum=FFFFFF&sideNums=7AA2F7&currStreakLabel=7AA2F7&sideLabels=C0CAF5&dates=565F89" alt="GitHub Streak" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=xushuo0629&show_icons=true&theme=default&rank_icon=github&bg_color=ffffff&title_color=0969DA&text_color=24292F&icon_color=8250DF&border_color=D0D7DE&custom_title=Shuo%20Xu%27s%20GitHub%20Stats" alt="GitHub Stats" />
+  <img height="165" src="https://streak-stats.demolab.com?user=xushuo0629&theme=default&background=ffffff&border=D0D7DE&stroke=D0D7DE&ring=0969DA&fire=CF222E&currStreakNum=24292F&sideNums=0969DA&currStreakLabel=0969DA&sideLabels=24292F&dates=57606A" alt="GitHub Streak" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xushuo0629&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7AA2F7&text_color=C0CAF5&border_color=1a1b27&custom_title=Most%20Used%20Languages" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xushuo0629&layout=compact&langs_count=8&theme=default&bg_color=ffffff&title_color=0969DA&text_color=24292F&border_color=D0D7DE&custom_title=Most%20Used%20Languages" alt="Top Languages" />
 </div>
 
 ## 🛠️ Tech Stack
@@ -78,10 +78,10 @@ I am an Algorithm Engineer at **Hefei Meyer Optoelectronic Technology INC.** in 
 ## ✨ Featured Projects
 
 <div align="center">
-  <a href="https://github.com/xushuo0629/XSformer"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=xushuo0629&repo=XSformer&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7AA2F7&text_color=C0CAF5&icon_color=BB9AF7&border_color=1a1b27" alt="XSformer"></a>
-  <a href="https://github.com/xushuo0629/CHO-PET-Denoise"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=xushuo0629&repo=CHO-PET-Denoise&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7AA2F7&text_color=C0CAF5&icon_color=BB9AF7&border_color=1a1b27" alt="CHO-PET-Denoise"></a>
-  <a href="https://github.com/xushuo0629/PDXIDA-STL2VOX"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=xushuo0629&repo=PDXIDA-STL2VOX&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7AA2F7&text_color=C0CAF5&icon_color=BB9AF7&border_color=1a1b27" alt="PDXIDA-STL2VOX"></a>
-  <a href="https://github.com/xushuo0629/X-ray-Attenuation-NIST2matlab"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=xushuo0629&repo=X-ray-Attenuation-NIST2matlab&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7AA2F7&text_color=C0CAF5&icon_color=BB9AF7&border_color=1a1b27" alt="X-ray-Attenuation-NIST2matlab"></a>
+  <a href="https://github.com/xushuo0629/XSformer"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=xushuo0629&repo=XSformer&theme=default&bg_color=ffffff&title_color=0969DA&text_color=24292F&icon_color=8250DF&border_color=D0D7DE" alt="XSformer"></a>
+  <a href="https://github.com/xushuo0629/CHO-PET-Denoise"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=xushuo0629&repo=CHO-PET-Denoise&theme=default&bg_color=ffffff&title_color=0969DA&text_color=24292F&icon_color=8250DF&border_color=D0D7DE" alt="CHO-PET-Denoise"></a>
+  <a href="https://github.com/xushuo0629/PDXIDA-STL2VOX"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=xushuo0629&repo=PDXIDA-STL2VOX&theme=default&bg_color=ffffff&title_color=0969DA&text_color=24292F&icon_color=8250DF&border_color=D0D7DE" alt="PDXIDA-STL2VOX"></a>
+  <a href="https://github.com/xushuo0629/X-ray-Attenuation-NIST2matlab"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=xushuo0629&repo=X-ray-Attenuation-NIST2matlab&theme=default&bg_color=ffffff&title_color=0969DA&text_color=24292F&icon_color=8250DF&border_color=D0D7DE" alt="X-ray-Attenuation-NIST2matlab"></a>
 </div>
 
 - **[XSformer](https://github.com/xushuo0629/XSformer)** — Deep-learning method for calculating the gamma-ray build-up factor for multilayer shields.
@@ -102,5 +102,5 @@ I am an Algorithm Engineer at **Hefei Meyer Optoelectronic Technology INC.** in 
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,45:4C1D95,100:2563EB&height=120&section=footer&text=Thanks%20for%20visiting&fontSize=24&fontColor=FFFFFF&animation=fadeIn&fontAlignY=70" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFFFFF,45:DBEAFE,100:EDE9FE&height=120&section=footer&text=Thanks%20for%20visiting&fontSize=24&fontColor=24292F&animation=fadeIn&fontAlignY=70" alt="Footer" />
 </div>
