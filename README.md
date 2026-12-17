@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFFFFF,45:DBEAFE,100:EDE9FE&height=220&section=header&text=Shuo%20Xu%20%C2%B7%20%E8%AE%B8%E7%A1%95&fontSize=44&fontColor=24292F&desc=Algorithm%20Engineer%20%7C%20X-ray%20Imaging%20%26%20Deep%20Learning&descAlignY=62&descSize=16&animation=fadeIn&fontAlignY=40" alt="Shuo Xu header" />
+  <img src="https://raw.githubusercontent.com/xushuo0629/xushuo0629/main/assets/header.svg" alt="Shuo Xu header" />
 </div>
 
 <div align="center">
@@ -97,5 +97,5 @@ I am an Algorithm Engineer at **Hefei Meyer Optoelectronic Technology INC.** in 
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFFFFF,45:DBEAFE,100:EDE9FE&height=120&section=footer&text=Thanks%20for%20visiting&fontSize=24&fontColor=24292F&animation=fadeIn&fontAlignY=70" alt="Footer" />
+  <img src="https://raw.githubusercontent.com/xushuo0629/xushuo0629/main/assets/footer.svg" alt="Footer" />
 </div>
